@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://b6fk0ci2tr2ox"]
+
+[node name="Node3D" type="Node3D" unique_id=1942449262]
+
+[node name="Floor" type="CSGBox3D" parent="." unique_id=671587982]
+use_collision = true
+size = Vector3(20, 0, 20)
+
+[node name="Wall" type="CSGBox3D" parent="." unique_id=1892411759]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.25, -10)
+use_collision = true
+size = Vector3(20, 2.5, 0.1)
+
+[node name="Wall2" type="CSGBox3D" parent="." unique_id=349775949]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.25, 10)
+use_collision = true
+size = Vector3(20, 2.5, 0.1)
+
+[node name="Wall3" type="CSGBox3D" parent="." unique_id=1248948623]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 10, 1.25, -9.536743e-07)
+use_collision = true
+size = Vector3(20, 2.5, 0.1)
+
+[node name="Wall4" type="CSGBox3D" parent="." unique_id=1255139769]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -10, 1.25, 0)
+use_collision = true
+size = Vector3(20, 2.5, 0.1)
+
+[node name="Wall5" type="CSGBox3D" parent="." unique_id=1775559456]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.25, -6)
+use_collision = true
+size = Vector3(20, 2.5, 0.1)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="Wall5" unique_id=1318204221]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7, -0.25, 0)
+operation = 2
+size = Vector3(1, 2, 0.2)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="Wall5" unique_id=142282976]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, 0)
+operation = 2
+size = Vector3(1.5, 1, 0.2)
